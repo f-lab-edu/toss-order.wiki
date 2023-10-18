@@ -1,1 +1,1 @@
-Welcome to the toss-order wiki!
+[프로젝트 스타일 가이드](https://github.com/f-lab-edu/toss-order/wiki/Style-Guide)
