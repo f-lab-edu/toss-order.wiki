@@ -84,7 +84,7 @@
 ## 명명규칙
 
 - **확장자**: 리엑트 컴포넌트 파일에는 `.jsx` 확장자를 사용한다.
-- **파일 이름**: 파스칼 형식의 이름을 사용한다. E.g., `ReservationCard.jsx`.
+- **파일 이름**: 케밥 형식의 이름을 사용한다. E.g., `reservation-card.jsx`.
 - **참조 값 이름**: 인스턴스는 카멜 형식으로, 리엑트 컴포넌트는 파스칼 형식의 이름을 사용한다.
   eslint: [`react/jsx-pascal-case`](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-pascal-case.md)
 
@@ -93,7 +93,7 @@
   import reservationCard from './ReservationCard';
 
   // good
-  import ReservationCard from './ReservationCard';
+  import ReservationCard from './reservation-card';
 
   // bad
   const ReservationItem = <ReservationCard />;
